@@ -13,7 +13,7 @@ RUN apt-get update && \
 
 FROM ghcr.io/nautobot/nautobot-dev:${NAUTOBOT_VERSION}-py${PYTHON_VER} as builder
 
-CMD ["nautobot-server", "runserver", "0.0.0.0:8080", "--insecure"]
+CMD ["nautobot-server", "runserver", "0.0.0.0:8443", "--insecure"]
 
 RUN apt-get update && \
     apt-get upgrade -y && \
